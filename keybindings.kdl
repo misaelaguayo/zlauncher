@@ -1,0 +1,16 @@
+// Example keybinding configuration for zlauncher
+// Add this to your Zellij config file (typically ~/.config/zellij/config.kdl)
+
+keybinds {
+    shared {
+        // Launch zlauncher with Ctrl+Space
+        bind "Ctrl Space" {
+            LaunchOrFocusPlugin "file:~/.config/zellij/plugins/zlauncher.wasm" {
+                floating true
+
+                // Configure commands as a JSON array (using KDL raw string)
+                commands r#"[{"name": "Build", "cmd": "cargo build"}, {"name": "Run", "cmd": "cargo run"}, {"name": "Test", "cmd": "cargo test"}, {"name": "Check", "cmd": "cargo check"}, {"name": "Format", "cmd": "cargo fmt"}, {"name": "Clippy", "cmd": "cargo clippy"}, {"name": "Git Status", "cmd": "git status"}, {"name": "Git Diff", "cmd": "git diff"}]"#
+            }
+        }
+    }
+}

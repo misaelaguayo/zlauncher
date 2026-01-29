@@ -1,0 +1,13 @@
+// Example Zellij layout file showing how to use zlauncher
+// Save this as a layout file and load it with: zellij --layout plugin.kdl
+
+layout {
+    pane
+
+    pane {
+        plugin location="file:target/wasm32-wasip1/release/zlauncher.wasm" {
+            // Configure commands as a JSON array (using KDL raw string)
+            commands r#"[{"name": "Build", "cmd": "cargo build"}, {"name": "Run", "cmd": "cargo run"}, {"name": "Test", "cmd": "cargo test"}, {"name": "Check", "cmd": "cargo check"}, {"name": "Format", "cmd": "cargo fmt"}, {"name": "Clippy", "cmd": "cargo clippy"}]"#
+        }
+    }
+}
