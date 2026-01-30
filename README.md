@@ -42,7 +42,7 @@ Add a keybinding to your Zellij config (`~/.config/zellij/config.kdl`):
 keybinds {
     shared {
         bind "Ctrl Space" {
-            LaunchOrFocusPlugin "file:~/.config/zellij/plugins/zlauncher.wasm" {
+            LaunchOrFocusPlugin "https://github.com/misaelaguayo/zlauncher/releases/latest/download/zlauncher.wasm" {
                 floating true
 
                 // Use KDL raw string syntax r#"..."# for the JSON array

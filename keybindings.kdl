@@ -5,7 +5,7 @@ keybinds {
     shared {
         // Launch zlauncher with Ctrl+Space
         bind "Ctrl Space" {
-            LaunchOrFocusPlugin "file:~/.config/zellij/plugins/zlauncher.wasm" {
+            LaunchOrFocusPlugin "https://github.com/misaelaguayo/zlauncher/releases/latest/download/zlauncher.wasm" {
                 floating true
 
                 // Configure commands as a JSON array (using KDL raw string)
