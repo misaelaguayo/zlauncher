@@ -1,17 +1,18 @@
 # zlauncher
 
-A Zellij plugin for launching custom commands from a floating pane.
+A Zellij plugin for launching commands that aren't in your history anymore that you always forget
+
+<img width="3372" height="1876" alt="image" src="https://github.com/user-attachments/assets/3777887e-8d4c-40b7-aa16-af717a8bcd15" />
 
 ## Features
 
 - Configurable list of commands
 - Fuzzy search to filter commands
 - Keyboard navigation (vim-style or arrow keys)
-- Opens commands in new floating panes
 
 ## Building
 
-### With Nix (recommended)
+### With Nix
 
 ```bash
 nix build
@@ -29,6 +30,9 @@ cargo build --release
 
 ## Installation
 
+Reference latest release https://github.com/misaelaguayo/zlauncher/releases/latest/download/zlauncher.wasm in [keybinding](https://zellij.dev/documentation/plugin-loading.html)
+
+Or manually with
 ```bash
 nix build
 cp result/lib/zlauncher.wasm ~/.config/zellij/plugins/
