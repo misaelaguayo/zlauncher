@@ -1,6 +1,6 @@
 # zlauncher
 
-A Zellij plugin for launching commands that aren't in your history anymore that you always forget
+A Zellij plugin for running commands you always forget about. I made this because there was one command that I would run very rarely but often enough that I would be annoyed when I had to look for it.
 
 <img width="3372" height="1876" alt="image" src="https://github.com/user-attachments/assets/3777887e-8d4c-40b7-aa16-af717a8bcd15" />
 
